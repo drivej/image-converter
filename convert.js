@@ -6,9 +6,9 @@ const sharp = require('sharp');
 const CONFIG = {
   inputDir: './images-in',
   outputDir: './images-out',
-  maxWidth: 800,      // Maximum width in pixels
-  maxHeight: 800,     // Maximum height in pixels
-  quality: 80,         // WebP quality (0-100)
+  maxWidth: 640,      // Maximum width in pixels
+  maxHeight: 640,     // Maximum height in pixels
+  quality: 75,         // WebP quality (0-100)
   fit: 'inside',       // Resize to fit within dimensions without distortion
 };
 
